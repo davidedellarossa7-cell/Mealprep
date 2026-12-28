@@ -1,1 +1,1 @@
-window.FB_CONFIG=null;
+window.FB_CONFIG={apiKey:"AIzaSyBQUrch5xPy8gNjAG1B6vjjI0cwzLpNtUI",authDomain:"mealprep-casa-73549.firebaseapp.com",projectId:"mealprep-casa-73549",storageBucket:"mealprep-casa-73549.firebasestorage.app",messagingSenderId:"870175507097",appId:"1:870175507097:web:abb060d13074fa5adeee08"};
